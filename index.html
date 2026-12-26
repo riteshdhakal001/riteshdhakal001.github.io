@@ -1,6 +1,91 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ritesh Dhakal</title>
-<h1>Ritesh Dhakal</h1>
-<p>Aircraft Design and Engineering student interested in jet engines and scramjets.</p>
+<title>Ritesh Dhakal | Aircraft design and propulsion</title>
+<meta name="description" content="Portfolio of Ritesh Dhakal, an Aircraft Design and Engineering student focused on jet engines and scramjets.">
+<style>
+:root{--bg:#f3f6f8;--ink:#14283a;--muted:#52677a;--line:#c5d2dc;--flame:#1f5fbf;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1d2b;--ink:#e6eef5;--muted:#9db1c3;--line:#2b4155;--flame:#7fb2ff}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 "Segoe UI",system-ui,sans-serif}
+main,header,footer{max-width:860px;margin:auto;padding:0 24px}
+nav{display:flex;gap:24px;flex-wrap:wrap;padding:20px 0}
+a{color:var(--flame)}
+h1{font:600 clamp(2.6rem,9vw,5rem)/1.05 Georgia,serif;margin:56px 0 16px}
+h2{font:600 1.6rem Georgia,serif;margin-bottom:12px}
+h3{font-size:1.05rem;margin-top:14px}
+.intro{font-size:1.25rem;max-width:34em;color:var(--muted)}
+svg{width:100%;margin:40px 0;color:var(--flame)}
+section{border-top:1px solid var(--line);padding:40px 0}
+p,li{max-width:40em}
+ul{padding-left:20px}
+footer{padding-top:24px;padding-bottom:32px;color:var(--muted)}
+/* Bright colours and animation */
+:root{--bg:#14063a;--ink:#fff;--muted:#d9ccff;--line:#5b3bb0;--flame:#2ee6ff;color-scheme:dark}
+body{background:linear-gradient(-45deg,#14063a,#3a0ca3,#8a0f6b,#06466b);background-size:400% 400%;animation:sky 14s ease infinite}
+h1{background:linear-gradient(90deg,#ffe14d,#ff5fa2,#2ee6ff,#ffe14d);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+h2{color:#ffe14d}
+nav a{text-decoration:none;font-weight:600;transition:transform .2s,color .2s}
+nav a:hover,nav a:focus-visible{color:#ff5fa2;transform:translateY(-3px)}
+svg path:first-child{stroke:#2ee6ff}
+svg path:nth-child(2){stroke:#ff5fa2;opacity:1;stroke-dasharray:14 8;animation:flow 1.2s linear infinite}
+svg path:last-child{stroke:#ffb000;stroke-width:4;animation:flow .5s linear infinite}
+@keyframes sky{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+@keyframes shine{to{background-position:-300% 0}}
+@keyframes flow{to{stroke-dashoffset:-22}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#activities">Activities</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <h1>Ritesh Dhakal</h1>
+  <p class="intro">Aircraft Design and Engineering student in China, working towards a future in jet engine and scramjet propulsion.</p>
+
+  <!-- Simplified scramjet flow path -->
+  <svg viewBox="0 0 800 150" role="img" aria-label="Simplified drawing of a scramjet flow path" fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M20 30H520L780 5M20 85L260 110H520L780 145"/>
+    <path d="M20 85L190 30L300 108L390 32L470 108" opacity=".5"/>
+    <path d="M500 70H760M520 52L770 35M520 90L770 112" stroke-dasharray="14 8"/>
+  </svg>
+</header>
+
+<main>
+  <section id="about">
+    <h2>About me</h2>
+    <p>I’m Ritesh Dhakal (Chinese name 颜超, Yanchao), from Nepal. I study 飞行器设计与工程 (Aircraft Design and Engineering) in China, where I’m also learning Chinese.</p>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <h3>How fuel type affects scramjet combustion</h3>
+    <p>A research paper I’m working on, comparing hydrocarbon fuels with hydrogen in supersonic combustion.</p>
+  </section>
+
+  <section id="activities">
+    <h2>Activities</h2>
+    <ul>
+      <li>Class monitor</li>
+      <li>Volunteer, helping the university receive first-year students</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <!-- Replace both copies of the email address below -->
+    <p>Email me at <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+    <p><a href="https://github.com/riteshdhakal001">My GitHub profile</a></p>
+  </section>
+</main>
+
+<footer>© 2026 Ritesh Dhakal</footer>
+</body>
+</html>
